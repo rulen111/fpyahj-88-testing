@@ -1,0 +1,11 @@
+Credit Card Validator Widget - Image Licenses
+
+visa.png - Freepik (https://www.flaticon.com/ru/authors/freepik)
+mir.png - Icons8 (https://icons8.com/icons)
+mastercard.png - Milkghost Studio (https://www.flaticon.com/ru/authors/milkghost-studio)
+jcb.png - Freepik (https://www.flaticon.com/ru/authors/freepik)
+discover.png - Icons8 (https://icons8.com/icons)
+amex.png - Icons8 (https://icons8.com/icons)
+
+All card brand names and logos are trademarks of their respective owners.
+This project is for educational purposes only.
